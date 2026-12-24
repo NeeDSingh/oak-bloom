@@ -119,7 +119,11 @@ section.inner#programs{display:block;padding:48px 0 40px;border:0}.heading{displ
 <path id="arrow" d="M4 12h16m-7-7 7 7-7 7"/>
 <path id="calendar" d="M3 6q0-2 2-2h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2zM7 2v5m10-5v5M3 10h18m-13 5 3 3 5-5"/>
 </defs></svg>
-<header id="home"><a class="brand" href="#home"><svg class="logo" viewBox="40 12 132 109"><use filter="url(#paper)" href="#flyer"/></svg><span>Oak Bloom<small>Child Care</small></span></a>
+<header id="home"><a class="brand" href="#home"><svg class="logo" aria-hidden="true" viewBox="40 12 132 109">
+<filter id="oak-ink" filterUnits="userSpaceOnUse" x="40" y="12" width="132" height="109" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 0 .071  0 0 0 0 .239  0 0 0 0 .161  -.65 -.65 -.25 1.25 0"/>
+</filter>
+<use href="#flyer" filter="url(#oak-ink)"/></svg><span>Oak Bloom<small>Child Care</small></span></a>
 <nav id="nav"><a href="#programs">Programs</a><a href="#info">Care & hours</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav>
 <button class="btn" data-tour><svg class="icon" viewBox="0 0 24 24"><use href="#calendar"/></svg>Request a visit</button>
 <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></header>
